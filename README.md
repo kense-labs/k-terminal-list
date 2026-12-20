@@ -1,6 +1,6 @@
 # k-terminal-list
 
-K1247 · 选择列表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1247 · 选择列表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端交互选择列表控制器，管理选中行游标、视窗滚动跟随与首尾边界钳制。
 
@@ -11,7 +11,7 @@ K1247 · 选择列表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_list;`：
 
 ```sh
-k add kense-labs/k-terminal-list --version "^0.1.0"
+k add kense-labs/k-terminal-list --version "^0.1.1"
 k lock
 k audit
 ```
