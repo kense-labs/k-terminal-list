@@ -13,5 +13,8 @@ fn main() {
 
     let up = terminal_list::choose_row(l, -10);
     assert(up.ok && up.cursor == 0 && up.scroll == 0);
+    assert(terminal_list::list_diagnostic(0) == "ok");
+    assert(terminal_list::list_diagnostic(1) == "invalid_list_bounds");
+    assert(terminal_list::list_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
