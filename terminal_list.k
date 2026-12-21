@@ -17,13 +17,13 @@ struct RowResult {
     scroll: i64  = 0,
 }
 
-fn list_diagnostic(rc: i64) -> const u8[:] {
+inline fn list_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_list_bounds"; }
     return "unknown_error";
 }
 
-fn choose_row(list: ListModel&, delta: i64) -> RowResult {
+inline fn choose_row(list: ListModel&, delta: i64) -> RowResult {
     if list.count <= 0 || list.view_h <= 0 || list.cursor < 0 || list.cursor >= list.count || list.scroll < 0 {
         return RowResult { ok: false, rc: 1, .. };
     }
